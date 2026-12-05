@@ -1,25 +1,3 @@
-# 方狗科技樹
-
-  * [CD-05B 方犬](https://github.com/SphericalCowww/ROS_leggedRobot_testBed): 測試機 <img src="https://github.com/SphericalCowww/ROS_leggedRobot_testBed/blob/main/CubicDogo.png" width="100">
-  * [CD-06B 方狗](https://github.com/SphericalCowww/CubicDoggo): 原型機 <img src="https://github.com/SphericalCowww/ROS_Cubic_Doggo/blob/main/CubicDoggo2.png" height="100"> 
-    -  [CD-06R 高機動方狗](https://github.com/SphericalCowww/CubicDoggo_06R): 結構強化，加裝 IMU 慣性測量單元 <img src="https://github.com/SphericalCowww/CubicDoggo_06R/blob/main/CubicDoggo2.png" height="100"> 
-    -  [CD-06Z 精神感應方狗](https://github.com/SphericalCowww/CubicDoggo_06Z): 物理模擬，強化學習 <img src="https://github.com/SphericalCowww/CubicDoggo_06Z/blob/main/fig_MuJoCo.webp" height="100">
-  * [CD-07B 方狗夫](https://github.com/SphericalCowww/CubicDoggo_07B): 採用高扭力、低成本的伺服馬達 <img src="https://github.com/SphericalCowww/CubicDoggo_07B/blob/main/fig_Wouf0.png" height="100">
-    - [CD-07R-35 高機動方狗夫](https://github.com/SphericalCowww/CubicDoggo_07R-35): 步態優化，加裝 IMU 慣性測量單元
-    - CD-07B-3 特裝型方狗夫: 加裝光達，攝像機，和麥克風
-    - [CD-N01 精神感應方狗夫](https://github.com/SphericalCowww/CubicDoggo_N01): 物理模擬，強化學習
-  * CD-09B 方狗姆: 加裝輪胎
-    - CD-09R 里克方狗姆: 輪腳整合優化，光達導航
-  * [CD-14A 方狗古](https://github.com/SphericalCowww/CubicDoggo_14A): 加裝機械臂，[機甲奪旗賽](https://github.com/SphericalCowww/tag_of_flag)專用 <img src="https://github.com/SphericalCowww/CubicDoggo_14A/blob/main/fig_Googboi0.png" height="100">
-    - CD-14L 撿棍型方狗古: PLA 結構優化
-    - CD-14B 高機動方狗古: 加裝 IMU 慣性測量單元
-    - CD-14JG 狙擊型方狗古: 搭載7個自由度的機械手
-    - CD-14J 里方狗古: 臂腳整合優化
-    - CD-N02 方狗克: 臂腳協同物理模擬，強化學習
-  * CD-Y15 方狗甘恩
-  * CD-AN03 方狗布勞: 大型語言模型決策樹
-    - CD-AN08 方狗艾爾: 加載懸停無人機
-
 # Cubic Doggo Tech Tree Roadmap
 
   * [CD-05B Cubic Dogo](https://github.com/SphericalCowww/ROS_leggedRobot_testBed): test machine <img src="https://github.com/SphericalCowww/ROS_leggedRobot_testBed/blob/main/CubicDogo.png" width="100">
@@ -57,4 +35,24 @@ For larger robots, the dynamic torque reserve matters more, so BLDC is the go-to
   * Doing the precise footing wrong with high grip will sharply increase vertical forces against the servos, causing a sort of implosion of the robot's legs
   * Having tested no-grip walking on a smooth surface versus on a carpet, the walk gait is not all of a sudden better on the carpet because of the increase in grip. The walk gait smoothness is more a matter of robot body balancing than about adding grip to the feet
 
+# 方狗科技樹
 
+  * [CD-05B 方犬](https://github.com/SphericalCowww/ROS_leggedRobot_testBed): 測試機 <img src="https://github.com/SphericalCowww/ROS_leggedRobot_testBed/blob/main/CubicDogo.png" width="100">
+  * [CD-06B 方狗](https://github.com/SphericalCowww/CubicDoggo): 原型機 <img src="https://github.com/SphericalCowww/ROS_Cubic_Doggo/blob/main/CubicDoggo2.png" height="100"> 
+    -  [CD-06R 高機動方狗](https://github.com/SphericalCowww/CubicDoggo_06R): 結構強化，加裝 IMU 慣性測量單元 <img src="https://github.com/SphericalCowww/CubicDoggo_06R/blob/main/CubicDoggo2.png" height="100"> 
+    -  [CD-06Z 精神感應方狗](https://github.com/SphericalCowww/CubicDoggo_06Z): 物理模擬，強化學習 <img src="https://github.com/SphericalCowww/CubicDoggo_06Z/blob/main/fig_MuJoCo.webp" height="100">
+  * [CD-07B 方狗夫](https://github.com/SphericalCowww/CubicDoggo_07B): 採用高扭力、低成本的伺服馬達 <img src="https://github.com/SphericalCowww/CubicDoggo_07B/blob/main/fig_Wouf0.png" height="100">
+    - [CD-07R-35 高機動方狗夫](https://github.com/SphericalCowww/CubicDoggo_07R-35): 步態優化，加裝 IMU 慣性測量單元
+    - CD-07B-3 特裝型方狗夫: 加裝光達，攝像機，和麥克風
+    - [CD-N01 精神感應方狗夫](https://github.com/SphericalCowww/CubicDoggo_N01): 物理模擬，強化學習
+  * CD-09B 方狗姆: 加裝輪胎
+    - CD-09R 里克方狗姆: 輪腳整合優化，光達導航
+  * [CD-14A 方狗古](https://github.com/SphericalCowww/CubicDoggo_14A): 加裝機械臂，[機甲奪旗賽](https://github.com/SphericalCowww/tag_of_flag)專用 <img src="https://github.com/SphericalCowww/CubicDoggo_14A/blob/main/fig_Googboi0.png" height="100">
+    - CD-14L 撿棍型方狗古: PLA 結構優化
+    - CD-14B 高機動方狗古: 加裝 IMU 慣性測量單元
+    - CD-14JG 狙擊型方狗古: 搭載7個自由度的機械手
+    - CD-14J 里方狗古: 臂腳整合優化
+    - CD-N02 方狗克: 臂腳協同物理模擬，強化學習
+  * CD-Y15 方狗甘恩
+  * CD-AN03 方狗布勞: 大型語言模型決策樹
+    - CD-AN08 方狗艾爾: 加載懸停無人機
