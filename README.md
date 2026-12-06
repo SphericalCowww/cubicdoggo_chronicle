@@ -16,7 +16,7 @@
     - CD-14JG Googhound: arm with 7-DOF
     - CD-14J ReGoog: arm-leg integration
     - CD-N02 Doggg: arm-leg coordination with RL
-    - SNRI: SO-101 Miniaturization Roborush Initiative, using ST3032
+    - SNRI: SO-101 Miniaturization Roborush Initiative, using ST3032 or SCS0009
   * CD-Y15 Gyanine: with a one-servo waist
   * CD-AN03 Brawboi: LLM decision tree, https://github.com/Sollimann/bonsai
     - CD-AN08 Elmutt: LLM and with drone hovering on the top: https://ts2.store/en/11643-ryze-tello-educational-drone.html?ts2_country=DE&ts2_currency=EUR
