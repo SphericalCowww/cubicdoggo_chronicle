@@ -7,6 +7,7 @@
   * [CD-07B Cubic Wouf](https://github.com/SphericalCowww/CubicDoggo_07B): with stronger and cheaper servos <img src="https://github.com/SphericalCowww/CubicDoggo_07B/blob/main/fig_Wouf0.png" height="100">
     - [CD-07R-35 Wouf High IMUbility](https://github.com/SphericalCowww/CubicDoggo_07R-35): gait optimization and with IMU
     - CD-07B-3 Wouf Custom: with LIDAR, camera, and microphone
+    - CD-07H Wouf Frisbee: with 4 propellers operating at the same speed, aiming to create a net 500 g of lift assistance to the 2 kg robot
     - [CD-N01 Isaac Neucommu](https://github.com/SphericalCowww/CubicDoggo_N01): with simulation (Isaac Sim) and reinforcement learning (Isaac Lab)
   * CD-09B Dogm: with wheels
     - CD-09R Rick Dogm: wheel-leg integration/optimization, and with LiDAR and ROS2 Nav2
@@ -44,7 +45,8 @@ For larger robots, the dynamic torque reserve matters more, so BLDC is the go-to
     -  [CD-06Z 精神感應方狗](https://github.com/SphericalCowww/CubicDoggo_06Z): 物理模擬，強化學習 <img src="https://github.com/SphericalCowww/CubicDoggo_06Z/blob/main/fig_MuJoCo.webp" height="100">
   * [CD-07B 方狗夫](https://github.com/SphericalCowww/CubicDoggo_07B): 採用高扭力、低成本的伺服馬達 <img src="https://github.com/SphericalCowww/CubicDoggo_07B/blob/main/fig_Wouf0.png" height="100">
     - [CD-07R-35 高機動方狗夫](https://github.com/SphericalCowww/CubicDoggo_07R-35): 步態優化，加裝 IMU慣性測量單元
-    - CD-07B-3 特裝型方狗夫: 加裝光達，攝像機，和麥克風
+    - CD-07B-3 特裝型方狗夫: 加裝光達，攝像機 和麥克風
+    - CD-07H 飛行型方狗夫: 加裝四軸推进马达，等速配備，目標給 2 kg 機體予以 500 g 的淨升力
     - [CD-N01 精神感應方狗夫](https://github.com/SphericalCowww/CubicDoggo_N01): 物理模擬，強化學習
   * CD-09B 方狗姆: 加裝輪胎
     - CD-09R 里克方狗姆: 輪腳整合優化，光達導航
