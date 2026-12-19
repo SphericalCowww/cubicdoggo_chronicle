@@ -10,7 +10,7 @@
     - [CD-N01 Isaac Neucommu](https://github.com/SphericalCowww/CubicDoggo_N01): with simulation (Isaac Sim) and reinforcement learning (Isaac Lab)
   * CD-09B Dogm: with wheels
     - CD-09R Rick Dogm: wheel-leg integration/optimization, and with LiDAR and ROS2 Nav2
-  * [CD-14A Googboi](https://github.com/SphericalCowww/CubicDoggo_14A): with SO-101 arm, designed for the [Tag of Flag](https://github.com/SphericalCowww/tag_of_flag) game <img src="https://github.com/SphericalCowww/CubicDoggo_14A/blob/main/fig_Googboi0.png" height="100">
+  * [CD-14A Cubic Googboi](https://github.com/SphericalCowww/CubicDoggo_14A): with SO-101 arm, designed for the [Tag of Flag](https://github.com/SphericalCowww/tag_of_flag) game <img src="https://github.com/SphericalCowww/CubicDoggo_14A/blob/main/fig_Googboi0.png" height="100">
     - CD-14L Goog Stickbringer: CAD structure optimization for ToF, including the controller redesign
     - CD-14B Goog Zoomie Mobility: camera on the arm and gait optimization with IMU
     - CD-14JG Googhound: arm with 7-DOF
