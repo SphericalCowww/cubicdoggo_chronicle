@@ -2,8 +2,8 @@
 
   * [CD-05B Cubic Dogo](https://github.com/SphericalCowww/ROS_leggedRobot_testBed): test machine <img src="https://github.com/SphericalCowww/ROS_leggedRobot_testBed/blob/main/CubicDogo.png" width="100">
   * [CD-06B Cubic Doggo](https://github.com/SphericalCowww/CubicDoggo): prototype <img src="https://github.com/SphericalCowww/ROS_Cubic_Doggo/blob/main/CubicDoggo2.png" height="100"> 
-    -  [CD-06R Doggo High Mobility](https://github.com/SphericalCowww/CubicDoggo_06R): mechanical improvements and with IMU <img src="https://github.com/SphericalCowww/CubicDoggo_06R/blob/main/CubicDoggo2.png" height="100"> 
-    -  [CD-06Z Doggo Neucommu](https://github.com/SphericalCowww/CubicDoggo_06Z): with simulation (Gazebo/MuJoCo) and reinforcement learning (PyTorch) <img src="https://github.com/SphericalCowww/CubicDoggo_06Z/blob/main/fig_MuJoCo.webp" height="100">
+    - [CD-06R Doggo High Mobility](https://github.com/SphericalCowww/CubicDoggo_06R): mechanical improvements and with IMU <img src="https://github.com/SphericalCowww/CubicDoggo_06R/blob/main/CubicDoggo2.png" height="100"> 
+    - [CD-06Z Doggo Neucommu](https://github.com/SphericalCowww/CubicDoggo_06Z): with simulation (Gazebo/MuJoCo) and reinforcement learning (PyTorch) <img src="https://github.com/SphericalCowww/CubicDoggo_06Z/blob/main/fig_MuJoCo.webp" height="100">
   * [CD-07B Cubic Wouf](https://github.com/SphericalCowww/CubicDoggo_07B): with stronger and cheaper servos <img src="https://github.com/SphericalCowww/CubicDoggo_07B/blob/main/fig_Wouf0.png" height="100">
     - [CD-07R-35 Wouf High IMUbility](https://github.com/SphericalCowww/CubicDoggo_07R-35): gait optimization and with IMU
     - CD-07B-3 Wouf Custom: with LIDAR, camera, and microphone
@@ -17,6 +17,7 @@
     - CD-14JG Googhound: arm with 7-DOF
     - CD-14J ReGoog: arm-leg integration
     - CD-N02 Doggg: arm-leg coordination with RL
+    - CD-AX03 Adzachnid: sprawling leg design for ToF
     - SNRI: SO-101 Miniaturization Roborush Initiative, using ST3032 or SCS0009
   * CD-Y15 Cubic Gyanine: with a one-servo waist
   * CD-AN03 Cubic Brawboi: LLM decision tree, https://github.com/Sollimann/bonsai
@@ -55,8 +56,9 @@ For larger robots, the dynamic torque reserve matters more, so BLDC is the go-to
     - CD-14B 高機動方狗古: 加裝 末端攝像機 和 IMU慣性測量單元
     - CD-14JG 狙擊型方狗古: 搭載 7 個自由度的機械手
     - CD-14J 里方狗古: 臂腳整合優化
+    - CD-AX03 方狗阿蛛: 伸展腳設計，用於機甲奪旗賽
     - CD-N02 方狗克: 臂腳協同物理模擬，強化學習
-    - SNRI (SO-101 Miniaturization Roborush Initiative): 手臂微型化機甲疾走計畫 
+    - SNRI (SO-101 Miniaturization Roborush Initiative): 手臂微型化機甲疾走計畫
   * CD-Y15 方狗甘恩: 加裝單馬達腰部關節
   * CD-AN03 方狗布勞: 大型語言模型決策樹
     - CD-AN08 方狗艾爾: 加載懸停無人機
