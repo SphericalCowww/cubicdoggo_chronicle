@@ -16,8 +16,8 @@
     - CD-14B Goog Zoomie Mobility: camera on the arm and gait optimization with IMU
     - CD-14JG Googhound: arm with 7-DOF
     - CD-14J ReGoog: arm-leg integration
-    - CD-N02 Doggg: arm-leg coordination with RL
-    - CD-AX03 Adzachnid: sprawling leg design for ToF
+    - CD-N02 Cubic Doggg: arm-leg coordination with RL
+    - CD-AX03 Cubic Adzachnid: sprawling leg design for ToF
     - SNRI: SO-101 Miniaturization Roborush Initiative, using ST3032 or SCS0009
   * CD-Y15 Cubic Gyanine: with a one-servo waist
   * CD-AN03 Cubic Brawboi: LLM decision tree, https://github.com/Sollimann/bonsai
