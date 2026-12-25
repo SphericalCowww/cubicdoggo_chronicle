@@ -13,10 +13,11 @@
     - CD-09R Rick Dogm: wheel-leg integration/optimization, and with LiDAR and ROS2 Nav2
   * [CD-14A Cubic Googboi](https://github.com/SphericalCowww/CubicDoggo_14A): with SO-101 arm, designed for the [Tag of Flag](https://github.com/SphericalCowww/tag_of_flag) game <img src="https://github.com/SphericalCowww/CubicDoggo_14A/blob/main/fig_Googboi0.png" height="100">
     - CD-14L Goog Stickbringer: CAD structure optimization for ToF, including the controller redesign
-    - CD-14B Goog Zoomie Mobility: camera on the arm and gait optimization with IMU
+    - CD-14G Goog Retriever: optimization as the ToF Engineer unit, including a camera on the arm
     - CD-14JG Googhound: arm with 7-DOF
     - CD-14J ReGoog: arm-leg integration
-    - CD-N02 Cubic Doggg: arm-leg coordination with RL
+    - CD-14B Goog Zoomie Mobility: gait optimization with IMU
+    - CD-N02 Cubic Doggg: arm-leg-IMU coordination with RL
     - CD-AX03 Cubic Adzachnid: sprawling leg design for ToF
     - SNRI: SO-101 Miniaturization Roborush Initiative, using ST3032 or SCS0009
   * CD-Y15 Cubic Gyanine: with a one-servo waist
@@ -46,17 +47,18 @@ For larger robots, the dynamic torque reserve matters more, so BLDC is the go-to
     -  [CD-06Z 精神感應方狗](https://github.com/SphericalCowww/CubicDoggo_06Z): 物理模擬，強化學習 <img src="https://github.com/SphericalCowww/CubicDoggo_06Z/blob/main/fig_MuJoCo.webp" height="100">
   * [CD-07B 方狗夫](https://github.com/SphericalCowww/CubicDoggo_07B): 採用高扭力、低成本的伺服馬達 <img src="https://github.com/SphericalCowww/CubicDoggo_07B/blob/main/fig_Wouf0.png" height="100">
     - [CD-07R-35 高機動方狗夫](https://github.com/SphericalCowww/CubicDoggo_07R-35): 步態優化，加裝 IMU慣性測量單元
-    - CD-07B-3 特裝型方狗夫: 加裝光達，攝像機 和麥克風
-    - CD-07H 飛行型方狗夫: 加裝四軸推进马达，等速配備，目標給 2 kg 機體予以 500 g 的淨升力
+    - CD-07B-3 特裝型方狗夫: 加裝光達，攝影機 和 麥克風
+    - CD-07H 升力型方狗夫: 加裝四軸螺旋槳馬達，等速配備，目標給 2 kg 機體予以 500 g 的淨升力
     - [CD-N01 精神感應方狗夫](https://github.com/SphericalCowww/CubicDoggo_N01): 物理模擬，強化學習
-  * CD-09B 方狗姆: 加裝輪胎
+  * CD-09B 方狗姆: 加裝輪子
     - CD-09R 里克方狗姆: 輪腳整合優化，光達導航
   * [CD-14A 方狗古](https://github.com/SphericalCowww/CubicDoggo_14A): 加裝機械臂，[機甲奪旗賽](https://github.com/SphericalCowww/tag_of_flag)專用 <img src="https://github.com/SphericalCowww/CubicDoggo_14A/blob/main/fig_Googboi0.png" height="100">
     - CD-14L 撿棍型方狗古: 針對機甲奪旗賽的CAD結構優化，包括控制器的優化
-    - CD-14B 高機動方狗古: 加裝 末端攝像機 和 IMU慣性測量單元
+    - CD-14G 工程型方狗古: 針對機甲奪旗賽 工程型機體 的優化，加裝手臂末端 攝影機
     - CD-14JG 狙擊型方狗古: 搭載 7 個自由度的機械手
     - CD-14J 里方狗古: 臂腳整合優化
-    - CD-AX03 方狗阿蛛: 伸展腳設計，用於機甲奪旗賽
+    - CD-14B 高機動方狗古: IMU慣性測量單元
+    - CD-AX03 方狗阿蛛: 外展式腿部設計，用於機甲奪旗賽
     - CD-N02 方狗克: 臂腳協同物理模擬，強化學習
     - SNRI (SO-101 Miniaturization Roborush Initiative): 手臂微型化機甲疾走計畫
   * CD-Y15 方狗甘恩: 加裝單馬達腰部關節
