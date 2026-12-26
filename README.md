@@ -18,11 +18,11 @@
     - CD-14J ReGoog: arm-leg integration
     - CD-14B Goog Zoomie Mobility: gait optimization with IMU
     - CD-N02 Cubic Doggg: arm-leg-IMU coordination with RL
-    - CD-AX03 Cubic Adzachnid: sprawling leg design for ToF
-    - SNRI: SO-101 Miniaturization Roborush Initiative, using ST3032 or SCS0009
   * CD-Y15 Cubic Gyanine: with a one-servo waist
+  * CD-AX03 Cubic Adzachnid: sprawling leg design for ToF
   * CD-AN03 Cubic Brawboi: agentic LLM decision tree, https://github.com/Sollimann/bonsai
     - CD-AN08 Cubic Elmutt: LLM and with drone/drones hovering on the top and has a dedicated docking platform (aiming for Crazyflie 2.1 drones and charging stations)
+  * SNRI: SO-101 Miniaturization Roborush Initiative, using ST3032 or SCS0009 for ToF Roborush leaque
 
 ## Servo comparison considerations
 
@@ -58,9 +58,9 @@ For larger robots, the dynamic torque reserve matters more, so BLDC is the go-to
     - CD-14JG 狙擊型方狗古: 搭載 7 個自由度的機械手
     - CD-14J 里方狗古: 臂腳整合優化
     - CD-14B 高機動方狗古: IMU慣性測量單元
-    - CD-AX03 方狗阿蛛: 外展式腿部設計，用於機甲奪旗賽
     - CD-N02 方狗克: 臂腳協同物理模擬，強化學習
-    - SNRI (SO-101 Miniaturization Roborush Initiative): 手臂微型化機甲疾走計畫
   * CD-Y15 方狗甘恩: 加裝單馬達腰部關節
+  * CD-AX03 方狗阿蛛: 外展式腿部設計，用於機甲奪旗賽
   * CD-AN03 方狗布勞: 大型語言模型代理式決策樹
     - CD-AN08 方狗艾爾: 搭載 懸停無人機 與 專用停機平台
+  * SNRI (SO-101 Miniaturization Roborush Initiative): 手臂微型化機甲疾走計畫
