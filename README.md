@@ -21,8 +21,8 @@
     - CD-AX03 Cubic Adzachnid: sprawling leg design for ToF
     - SNRI: SO-101 Miniaturization Roborush Initiative, using ST3032 or SCS0009
   * CD-Y15 Cubic Gyanine: with a one-servo waist
-  * CD-AN03 Cubic Brawboi: LLM decision tree, https://github.com/Sollimann/bonsai
-  * CD-AN08 Cubic Elmutt: LLM and with drone/drones hovering on the top and has a dedicated docking platform
+  * CD-AN03 Cubic Brawboi: agentic LLM decision tree, https://github.com/Sollimann/bonsai
+    - CD-AN08 Cubic Elmutt: LLM and with drone/drones hovering on the top and has a dedicated docking platform (aiming for Crazyflie 2.1 drones and charging stations)
 
 ## Servo comparison considerations
 
@@ -62,5 +62,5 @@ For larger robots, the dynamic torque reserve matters more, so BLDC is the go-to
     - CD-N02 方狗克: 臂腳協同物理模擬，強化學習
     - SNRI (SO-101 Miniaturization Roborush Initiative): 手臂微型化機甲疾走計畫
   * CD-Y15 方狗甘恩: 加裝單馬達腰部關節
-  * CD-AN03 方狗布勞: 大型語言模型決策樹
-    - CD-AN08 方狗艾爾: 加載懸停無人機 和 專用停機場
+  * CD-AN03 方狗布勞: 大型語言模型代理式決策樹
+    - CD-AN08 方狗艾爾: 搭載 懸停無人機 與 專用停機平台
