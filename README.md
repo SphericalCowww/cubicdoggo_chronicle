@@ -21,7 +21,7 @@
   * CD-Y15 Cubic Gyanine: with a one-servo waist
   * CD-AX03 Cubic Adzachnid: sprawling leg design for ToF
   * CD-AN03 Cubic Brawboi: agentic LLM decision tree, https://github.com/Sollimann/bonsai
-    - CD-AN08 Cubic Elmutt: LLM and with drone/drones hovering on the top and has a dedicated docking platform (aiming for Crazyflie 2.1 drones and charging stations)
+    - CD-AN08 Cubic Elmutt: agentic LLM and with drone/drones hovering on top and a dedicated docking platform (aiming for a Crazyflie 2.1 drone and its charging station or multiple ESP-FLY drones)
   * SNRI: SO-101 Miniaturization Roborush Initiative, using ST3032 or SCS0009 for ToF Roborush leaque
 
 ## Servo comparison considerations
